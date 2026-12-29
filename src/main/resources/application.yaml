@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: batch1
+
+  datasource:
+    url: jdbc:postgresql://aws-1-eu-west-1.pooler.supabase.com:6543/postgres?sslmode=require
+    username: postgres.obpmldseeunsgmtxmqer
+    password: lcf1YdjX0taouQUB
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
