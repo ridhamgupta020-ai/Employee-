@@ -20,6 +20,6 @@ public class Employee {
     private String Name;
     @Column(name = "branch", nullable = false, length = 100)
     private String branch;
-    @Column(name = "salary", nullable = false,length = 100)
+    @Column(name = "salary", nullable = false, length = 100)
     private Double salary;
 }
